@@ -1,0 +1,5 @@
+output,rank,parameter,mu_star,sigma
+COP_sys,1,T_W_BOT_degC,nan,nan
+COP_sys,2,T_W_TOP_degC,1.1637189327773534,0.3890674498469438
+W_dot_tot,1,T_W_BOT_degC,nan,nan
+W_dot_tot,2,T_W_TOP_degC,18.295245984031677,21.007596087404536

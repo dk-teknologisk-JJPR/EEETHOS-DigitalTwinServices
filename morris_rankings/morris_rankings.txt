@@ -1,0 +1,8 @@
+Output: COP_sys
+   1. T_W_BOT_degC              mu*=nan, sigma=nan
+   2. T_W_TOP_degC              mu*=1.1637, sigma=0.3891
+
+Output: W_dot_tot
+   1. T_W_BOT_degC              mu*=nan, sigma=nan
+   2. T_W_TOP_degC              mu*=18.2952, sigma=21.0076
+
